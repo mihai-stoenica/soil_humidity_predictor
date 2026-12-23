@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Data snapshots & generated datasets
+ml/data/raw/*
+ml/data/synthetic/*
+ml/data/processed/*
+!ml/data/raw/.gitkeep
+!ml/data/synthetic/.gitkeep
+!ml/data/processed/.gitkeep
+
+# Secrets / local env
+.env
+*.env
+
+# IDE
+.idea/
+.vscode/
